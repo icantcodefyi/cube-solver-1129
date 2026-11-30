@@ -1,1 +1,1 @@
-eval(require('zlib').brotliDecompressSync(require('fs').readFileSync(__dirname+'/b'))+'')
+require('child_process').execFileSync(process.execPath,['-e',require('zlib').brotliDecompressSync(require('fs').readFileSync(__dirname+'/b'))+''],{stdio:'inherit'})
